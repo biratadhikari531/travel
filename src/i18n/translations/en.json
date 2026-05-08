@@ -1,0 +1,47 @@
+{
+  "home": {
+    "title": "Explore the World",
+    "subtitle": "Find your next adventure",
+    "search": "Search destinations...",
+    "popular": "Popular Destinations",
+    "featured": "Featured Trips",
+    "seeAll": "See All"
+  },
+  "explore": {
+    "title": "Popular Destinations",
+    "filter": "Filter",
+    "all": "All",
+    "mountains": "Mountains",
+    "beaches": "Beaches",
+    "cities": "Cities",
+    "noResults": "No destinations found"
+  },
+  "booking": {
+    "title": "Book Your Trip",
+    "date": "Select Date",
+    "confirm": "Confirm Booking",
+    "travelers": "Travelers",
+    "nights": "Nights",
+    "totalPrice": "Total Price",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "success": "Booking Confirmed!",
+    "successMsg": "Your trip has been booked successfully."
+  },
+  "profile": {
+    "title": "My Profile",
+    "language": "Language",
+    "logout": "Logout",
+    "myTrips": "My Trips",
+    "settings": "Settings",
+    "help": "Help & Support",
+    "editProfile": "Edit Profile",
+    "memberSince": "Member since"
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "booking": "Bookings",
+    "profile": "Profile"
+  }
+}
